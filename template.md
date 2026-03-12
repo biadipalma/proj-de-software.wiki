@@ -1,0 +1,1 @@
+[Especificação do Projeto.docx](https://github.com/user-attachments/files/25933634/Especificacao.do.Projeto.docx)
