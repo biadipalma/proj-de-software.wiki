@@ -1,4 +1,4 @@
-# Parte I — Elicitação e Análise de Requisitos
+Elicitação e Análise de Requisitos
 
 ## 1 Objetivo
 - [1 Objetivo](Parte-I/1-Objetivo)
