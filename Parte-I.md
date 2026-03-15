@@ -1,5 +1,3 @@
-## Elicitação e Análise de Requisitos
-
 ## 1 Objetivo
 - [1 Objetivo](1-Objetivo)
 
