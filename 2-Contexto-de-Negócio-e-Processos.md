@@ -6,11 +6,11 @@ Os eventos disponíveis na plataforma serão previamente cadastrados pela admini
 
 Entre as principais funcionalidades previstas para o sistema, destacam-se:
 
-- cadastro de usuários com verificação de identidade
-- visualização de eventos organizados por região e data
-- publicação simples de ingressos disponíveis para revenda
-- possibilidade de negociação de valores entre compradores e vendedores
-- intermediação do pagamento realizada pela própria plataforma
-- retenção temporária do valor pago até a confirmação da transferência do ingresso
-- sistema de avaliação entre usuários
-- sistema de suporte para resolução de problemas ou dúvidas relacionadas à plataforma
+- cadastro de usuários com verificação de identidade;
+- visualização de eventos organizados por região e data;
+- publicação simples de ingressos disponíveis para revenda;
+- possibilidade de negociação de valores entre compradores e vendedores;
+- intermediação do pagamento realizada pela própria plataforma;
+- retenção temporária do valor pago até a confirmação da transferência do ingresso;
+- sistema de avaliação entre usuários;
+- sistema de suporte para resolução de problemas ou dúvidas relacionadas à plataforma;
