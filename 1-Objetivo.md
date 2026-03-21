@@ -2,4 +2,4 @@ O objetivo deste projeto é propor o desenvolvimento de uma plataforma digital (
 
 Além disso, os eventos disponíveis na plataforma serão previamente cadastrados pela administração do sistema, garantindo maior padronização das informações e evitando duplicidade. Dessa forma, os usuários poderão apenas selecionar eventos existentes ao anunciar ou buscar ingressos. 
 
-A plataforma também contará com um sistema de suporte, permitindo que os usuários solicitem ajuda em casos de problemas relacionados à conta, pagamentos, negociações ou transferência de ingressos.
+A plataforma também contará com um sistema de suporte, permitindo que os usuários solicitem ajuda em casos de problemas relacionados à conta, pagamentos, negociações ou transferência de ingressos. O sistema também adotará mecanismos de segurança, como autenticação por login e senha, proteção dos dados dos usuários e aceitação de termos de uso, garantindo a confiabilidade da plataforma.
