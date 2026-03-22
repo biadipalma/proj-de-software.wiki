@@ -12,6 +12,6 @@ Entre as principais funcionalidades previstas para o sistema, destacam-se:
 - publicação simples de ingressos disponíveis para revenda;
 - possibilidade de negociação de valores entre compradores e vendedores;
 - intermediação do pagamento realizada pela própria plataforma;
-- retenção temporária do valor pago até a confirmação da transferência do ingresso;
+- retenção temporária do valor pago até a confirmação automática da compensação financeira e posterior confirmação da transferência do ingresso;
 - sistema de avaliação entre usuários;
 - sistema de suporte para resolução de problemas ou dúvidas relacionadas à plataforma;
