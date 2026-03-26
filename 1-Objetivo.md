@@ -1,7 +1,1 @@
-O objetivo deste projeto é desenvolver uma plataforma digital (aplicativo ou site) voltada para a revenda segura de ingressos entre pessoas físicas. A proposta surge para reduzir problemas comuns nesse tipo de negociação, como fraudes, ingressos falsos e a falta de confiança entre compradores e vendedores.
-
-A plataforma funcionará como intermediadora das transações, oferecendo recursos como validação de identidade dos usuários por meio do envio de documentos, retenção temporária do pagamento até a confirmação automática da compensação financeira e, em seguida, a confirmação da transferência do ingresso. Além disso, os eventos serão organizados por data e região, facilitando a navegação e a busca.
-
-Outro ponto importante é que os eventos disponíveis serão previamente cadastrados pela administração do sistema. Isso ajuda a manter as informações padronizadas e evita duplicidades, permitindo que os usuários apenas selecionem eventos já existentes ao anunciar ou procurar ingressos.
-
-A plataforma também contará com um sistema de suporte, onde os usuários poderão solicitar ajuda em casos de problemas relacionados à conta, pagamentos, negociações ou transferência de ingressos. Para garantir a segurança e a confiabilidade do sistema, serão adotados mecanismos como autenticação por login e senha, proteção dos dados dos usuários e aceitação dos termos de uso.
+O objetivo deste projeto é reduzir os riscos e a falta de confiança na revenda de ingressos entre pessoas físicas. Busca-se proporcionar maior segurança nas negociações entre compradores e vendedores. Pretende-se minimizar a ocorrência de fraudes e problemas comuns nesse tipo de transação. Além disso, visa-se tornar o processo de revenda mais confiável e organizado.
