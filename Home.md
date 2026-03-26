@@ -1,7 +1,5 @@
 Projeto de Software:
 
-Minicurrículo dos Integrantes:
-
 Beatriz Di Palma Carvalho – 10439477
 Estudante de ciência da computação na Universidade Presbiteriana Mackenzie. Possui interesse em produtos e projetos em tecnologia. Atua academicamente com modelagem de dados, engenharia de software e construção de soluções digitais.
 
