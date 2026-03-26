@@ -10,6 +10,6 @@ O contexto de negócio envolve três principais agentes:
 
 * Vendedor– responsável por disponibilizar ingressos para revenda  
 * Comprador – interessado em adquirir ingressos  
-* Plataforma (Intermediador)''' – responsável por garantir a segurança e organização do processo  
+* Plataforma (Intermediador) – responsável por garantir a segurança e organização do processo  
 
 Nesse contexto, a plataforma organiza as ofertas de ingressos, intermedia o pagamento e garante maior confiabilidade nas transações realizadas entre as partes.
