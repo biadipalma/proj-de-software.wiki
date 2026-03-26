@@ -1,17 +1,15 @@
-O sistema proposto consiste em uma plataforma digital que atuará como intermediadora na revenda de ingressos entre pessoas físicas, buscando oferecer maior segurança e organização durante as transações.
+O sistema proposto consiste em uma plataforma digital que atua como intermediadora na revenda de ingressos entre pessoas físicas.
 
-É importante destacar que a plataforma não terá participação na venda inicial dos ingressos realizada pelos organizadores de eventos. Seu objetivo será exclusivamente facilitar e tornar mais segura a revenda entre usuários que já possuem ingressos.
+Seu objetivo é proporcionar maior segurança e organização durante as transações entre compradores e vendedores.
 
-Os eventos disponíveis na plataforma serão previamente cadastrados pela administração do sistema, permitindo que os usuários visualizem os eventos disponíveis e selecionem o evento correspondente ao anunciar ingressos.
+A plataforma não participa da venda inicial dos ingressos, sendo responsável apenas por intermediar o processo de revenda.
 
-Entre as principais funcionalidades previstas para o sistema, destacam-se:
+Os eventos disponíveis são previamente cadastrados por um administrador, garantindo padronização e organização das informações.
 
-- cadastro de usuários com autenticação por login e senha;
-- verificação de identidade dos usuários;
-- visualização de eventos organizados por região e data;
-- publicação simples de ingressos disponíveis para revenda;
-- possibilidade de negociação de valores entre compradores e vendedores;
-- intermediação do pagamento realizada pela própria plataforma;
-- retenção temporária do valor pago até a confirmação automática da compensação financeira e posterior confirmação da transferência do ingresso;
-- sistema de avaliação entre usuários;
-- sistema de suporte para resolução de problemas ou dúvidas relacionadas à plataforma;
+O contexto de negócio envolve três principais agentes:
+
+* '''Vendedor''' – responsável por disponibilizar ingressos para revenda  
+* '''Comprador''' – interessado em adquirir ingressos  
+* '''Plataforma (Intermediador)''' – responsável por garantir a segurança e organização do processo  
+
+Nesse contexto, a plataforma organiza as ofertas de ingressos, intermedia o pagamento e garante maior confiabilidade nas transações realizadas entre as partes.
