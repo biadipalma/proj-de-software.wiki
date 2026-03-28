@@ -6,10 +6,11 @@ A plataforma não participa da venda inicial dos ingressos, sendo responsável a
 
 Os eventos disponíveis são previamente cadastrados por um administrador, garantindo padronização e organização das informações.
 
-O contexto de negócio envolve três principais agentes:
+O contexto de negócio envolve quatro principais agentes:
 
 * Vendedor– responsável por disponibilizar ingressos para revenda  
 * Comprador – interessado em adquirir ingressos  
-* Mediador (Sistema) – responsável por garantir a segurança e organização do processo  
+* Mediador (Sistema+ administrador) – responsável por garantir a segurança e organização do processo  
+* Visitante - Analisa informações
 
 Nesse contexto, a plataforma organiza as ofertas de ingressos, intermedia o pagamento e garante maior confiabilidade nas transações realizadas entre as partes.
