@@ -1,5 +1,3 @@
-# Parte II — Casos de Uso e Requisitos
-
 ## 3 Casos de Uso e Requisitos
 - [3.0 Casos de Uso e Requisitos](3.0-Casos-de-Uso-e-Requisitos)
 
