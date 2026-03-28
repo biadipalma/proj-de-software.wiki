@@ -2,6 +2,7 @@
 
 ## 3 Casos de Uso e Requisitos
 
+- [3.0 Casos de Uso e Requisitos](3.0 Casos de Uso e Requisitos)
 - [3.1 Diagrama de Casos de Uso](3.1-Diagrama-de-Casos-de-Uso)
 - [3.2 Especificação do Cenário de Caso de Uso](3.2-Cenario-de-Caso-de-Uso)
 - [3.3 Diagrama de Estados](3.3-Diagrama-de-Estados)
