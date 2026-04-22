@@ -18,3 +18,7 @@
 
 ## 3.6 Requisitos Não Funcionais
 - [3.6 Requisitos Não Funcionais](3.6-Requisitos-Nao-Funcionais)
+
+## 3.7 Casos de Uso X Requisitos
+- [3.7 Casos de Uso X Requisitos](3.7-Casos-de-Uso-X-Requisitos)
+
