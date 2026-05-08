@@ -1,4 +1,4 @@
-Não sei se está certo 
+
 
 ## 1. Introdução
 
@@ -500,29 +500,3 @@ Implementar sistema de notificações.
 
 - Comunicação desacoplada
 - Melhor escalabilidade
-
----
-
-## 6.6 Singleton Pattern
-
-### Objetivo
-
-Garantir instância única.
-
-### Aplicação
-
-- Logger
-- Configurações
-- Conexão de banco
-
----
-
-## 6.7 MVC (Model-View-Controller)
-
-### Objetivo
-
-Separar interface, controle e dados.
-
-### Aplicação
-
-Frontend e backend.
