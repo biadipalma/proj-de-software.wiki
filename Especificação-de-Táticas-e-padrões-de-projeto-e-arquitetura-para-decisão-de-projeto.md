@@ -1,5 +1,4 @@
 Não sei se está certo 
-# Especificação de Táticas, Padrões de Projeto e Arquitetura para Decisão de Projeto
 
 ## 1. Introdução
 
