@@ -1,409 +1,150 @@
-
-
-## 1. Introdução
-
-Este documento apresenta as decisões arquiteturais, táticas de qualidade e padrões de projeto recomendados para o sistema de revenda segura de ingressos.
-
-O objetivo é definir uma arquitetura robusta, escalável, segura e de fácil manutenção, alinhada aos requisitos funcionais e não funcionais levantados.
-
-O sistema atua como mediador entre compradores e vendedores de ingressos, garantindo segurança nas transações, validação de usuários e controle das negociações.
+# Especificação de Táticas, Padrões de Projeto e Arquitetura para Decisão de Projeto
 
 ---
 
-# 2. Objetivos Arquiteturais
+# 1. Introdução
 
-A arquitetura do sistema deve atender principalmente aos seguintes atributos de qualidade:
+Este documento apresenta as decisões arquiteturais, táticas de qualidade e padrões de projeto utilizados no desenvolvimento da plataforma de revenda segura de ingressos.
+
+O sistema tem como objetivo intermediar transações entre compradores e vendedores de ingressos, garantindo maior segurança, confiabilidade e organização no processo de negociação.
+
+A arquitetura foi definida considerando os requisitos funcionais e não funcionais do projeto, priorizando:
 
 - Segurança
 - Escalabilidade
 - Disponibilidade
 - Desempenho
-- Manutenibilidade
 - Confiabilidade
-- Auditabilidade
-- Usabilidade
-
-Esses atributos estão diretamente relacionados aos requisitos não funcionais definidos no projeto.
+- Manutenibilidade
 
 ---
 
-# 3. Estilo Arquitetural Escolhido
+# 2. Arquitetura Escolhida
 
-## 3.1 Arquitetura em Camadas (Layered Architecture)
+## 2.1 Arquitetura em Camadas
 
-O sistema utilizará arquitetura em camadas devido à simplicidade de organização, separação de responsabilidades e facilidade de manutenção.
+O sistema utilizará arquitetura em camadas (Layered Architecture), permitindo separação de responsabilidades e melhor organização do código.
 
-### Camadas da aplicação
+## Camadas do sistema
 
-### 1. Camada de Apresentação (Frontend)
-
-Responsável pela interface com o usuário.
-
-#### Funções
-
-- Exibição de anúncios
-- Cadastro e login
-- Busca de eventos
-- Negociação
-- Painel administrativo
-- Avaliações
-
-#### Tecnologias sugeridas
-
-- React
-- Next.js
-- Tailwind CSS
+| Camada | Responsabilidade |
+|---|---|
+| Frontend | Interface e interação com usuário |
+| Backend/API | Regras de negócio |
+| Domínio | Entidades e regras centrais |
+| Persistência | Comunicação com banco de dados |
+| Infraestrutura | Serviços externos e integrações |
 
 ---
 
-### 2. Camada de Aplicação (Backend/API)
+## 2.2 Modelo Arquitetural
 
-Responsável pelas regras de negócio.
+O projeto seguirá inicialmente um modelo:
 
-#### Funções
+- Monólito modular
 
-- Processamento de pagamentos
-- Controle de negociações
-- Gestão de anúncios
-- Validação de usuários
-- Controle de autenticação
-- Mediação de conflitos
+Essa abordagem reduz a complexidade inicial e facilita manutenção durante o desenvolvimento.
 
-#### Tecnologias sugeridas
+### Possível evolução futura
 
-- Node.js
-- NestJS ou Express
+O sistema poderá evoluir futuramente para microsserviços, separando módulos como:
 
----
-
-### 3. Camada de Domínio
-
-Responsável pelas entidades e regras centrais do negócio.
-
-#### Entidades principais
-
-- Usuário
-- Comprador
-- Vendedor
-- Evento
-- Ingresso
-- Anúncio
-- Negociação
-- Pagamento
-- Avaliação
-- Chamado
-
----
-
-### 4. Camada de Persistência
-
-Responsável pelo acesso ao banco de dados.
-
-#### Tecnologias sugeridas
-
-- PostgreSQL
-- Prisma ORM ou TypeORM
-
----
-
-### 5. Camada de Infraestrutura
-
-Responsável pelos serviços externos.
-
-#### Funções
-
-- Gateway de pagamento
-- Serviço de e-mail
-- Serviço de notificações
-- Logs
-- Monitoramento
-- Armazenamento de documentos
-
-#### Tecnologias sugeridas
-
-- AWS S3
-- Stripe/Mercado Pago
-- Redis
-- RabbitMQ
-- Docker
-
----
-
-# 4. Arquitetura Geral do Sistema
-
-## 4.1 Modelo Arquitetural
-
-O sistema seguirá inicialmente um modelo monolítico modular.
-
-### Motivos da escolha
-
-- Facilidade de desenvolvimento inicial
-- Menor complexidade operacional
-- Facilidade de manutenção para equipes pequenas
-- Menor custo de infraestrutura
-- Melhor integração entre módulos no início do projeto
-
-### Evolução futura
-
-O sistema poderá evoluir para microsserviços conforme crescimento da plataforma.
-
-#### Serviços candidatos para separação futura
-
-- Serviço de pagamentos
-- Serviço de notificações
-- Serviço de autenticação
-- Serviço de chat
-- Serviço de auditoria
-
----
-
-# 5. Táticas Arquiteturais por Atributo de Qualidade
-
-## 5.1 Segurança
-
-### Objetivo
-
-Garantir proteção de dados, autenticação segura e prevenção contra fraudes.
-
-### Táticas adotadas
-
-#### Autenticação JWT
-
-- Tokens para autenticação de usuários
-- Sessões stateless
-- Expiração automática
-
-#### Criptografia de senhas
-
-- Uso de bcrypt
-- Hash irreversível
-
-#### Controle de acesso por papéis (RBAC)
-
-##### Papéis
-
-- Visitante
-- Comprador
-- Vendedor
-- Administrador
-
-#### HTTPS obrigatório
-
-- Criptografia de tráfego
-- Proteção contra interceptação
-
-#### Validação de documentos
-
-- Aprovação manual ou automatizada
-- Prevenção de fraudes
-
-#### Logs de auditoria
-
-- Registro de ações críticas
-- Histórico de pagamentos
-- Registro de alterações
-
-#### Proteção contra ataques
-
-- Rate limiting
-- Proteção CSRF
-- Sanitização de entrada
-- Proteção XSS
-- Proteção SQL Injection
-
----
-
-## 5.2 Desempenho
-
-### Objetivo
-
-Garantir respostas rápidas mesmo com múltiplos usuários.
-
-### Táticas adotadas
-
-#### Cache com Redis
-
-##### Aplicações
-
-- Eventos populares
-- Consultas frequentes
-- Sessões temporárias
-
-#### Paginação
-
-Evitar carregamento excessivo de anúncios.
-
-#### Processamento assíncrono
-
-##### Aplicações
-
-- Envio de e-mails
+- Pagamentos
 - Notificações
+- Chat
 - Auditoria
-- Geração de comprovantes
-
-#### Filas com RabbitMQ
-
-Melhora processamento concorrente.
-
-#### Índices no banco de dados
-
-##### Campos indexados
-
-- Evento
-- Cidade
-- Data
-- Usuário
-- Status da transação
+- Autenticação
 
 ---
 
-## 5.3 Escalabilidade
+# 3. Táticas Arquiteturais
+
+## 3.1 Segurança
+
+### Objetivo
+
+Garantir proteção de dados e prevenção contra fraudes.
+
+| Tática | Aplicação |
+|---|---|
+| JWT | Autenticação segura |
+| HTTPS | Criptografia de comunicação |
+| RBAC | Controle de permissões |
+| bcrypt | Criptografia de senhas |
+| Logs de auditoria | Rastreamento de ações |
+| Validação documental | Prevenção de fraudes |
+| Rate limiting | Proteção contra ataques |
+
+---
+
+## 3.2 Desempenho
+
+### Objetivo
+
+Garantir respostas rápidas para múltiplos usuários.
+
+| Tática | Aplicação |
+|---|---|
+| Redis | Cache de consultas |
+| Paginação | Redução de carga |
+| Índices SQL | Busca otimizada |
+| RabbitMQ | Processamento assíncrono |
+| Filas | Melhor concorrência |
+
+---
+
+## 3.3 Escalabilidade
 
 ### Objetivo
 
 Permitir crescimento da plataforma sem perda de desempenho.
 
-### Táticas adotadas
-
-#### Escalabilidade horizontal
-
-- Uso de containers Docker
-- Balanceamento de carga
-
-#### Separação modular
-
-##### Módulos independentes
-
-- Usuários
-- Eventos
-- Pagamentos
-- Negociações
-- Avaliações
-- Suporte
-
-#### Banco relacional escalável
-
-- PostgreSQL
-- Replicação futura
-
-#### Serviços desacoplados
-
-Comunicação por filas e eventos.
+| Tática | Aplicação |
+|---|---|
+| Docker | Escalabilidade horizontal |
+| Balanceamento de carga | Distribuição de requisições |
+| Modularização | Separação de domínios |
+| Serviços desacoplados | Menor dependência |
 
 ---
 
-## 5.4 Disponibilidade
+## 3.4 Disponibilidade
 
 ### Objetivo
 
 Garantir funcionamento contínuo do sistema.
 
-### Táticas adotadas
-
-#### Deploy em nuvem
-
-##### Sugestões
-
-- AWS
-- Azure
-- Google Cloud
-
-#### Balanceamento de carga
-
-Distribuição de requisições.
-
-#### Monitoramento contínuo
-
-##### Ferramentas
-
-- Grafana
-- Prometheus
-- CloudWatch
-
-#### Backups automáticos
-
-- Backup diário
-- Recuperação rápida
-
-#### Health Checks
-
-Monitoramento dos serviços ativos.
+| Tática | Aplicação |
+|---|---|
+| Backup automático | Recuperação de dados |
+| Health checks | Monitoramento |
+| Cloud computing | Alta disponibilidade |
+| Monitoramento contínuo | Detecção de falhas |
 
 ---
 
-## 5.5 Confiabilidade
+## 3.5 Confiabilidade
 
 ### Objetivo
 
 Garantir integridade das transações.
 
-### Táticas adotadas
-
-#### Transações ACID
-
-Principalmente em:
-
-- Compras
-- Pagamentos
-- Liberação de valores
-
-#### Sistema de escrow
-
-Valor fica retido até confirmação do ingresso.
-
-#### Confirmação dupla
-
-- Transferência registrada
-- Recebimento confirmado
-
-#### Recuperação automática
-
-Rollback em falhas críticas.
+| Tática | Aplicação |
+|---|---|
+| Transações ACID | Consistência de dados |
+| Escrow | Retenção segura de pagamento |
+| Rollback | Recuperação em falhas |
+| Confirmação dupla | Garantia de entrega |
 
 ---
 
-## 5.6 Manutenibilidade
+# 4. Padrões de Projeto Utilizados
+
+## 4.1 Repository Pattern
 
 ### Objetivo
 
-Facilitar manutenção e evolução do sistema.
-
-### Táticas adotadas
-
-#### Separação de responsabilidades
-
-Uso de arquitetura em camadas.
-
-#### Código modular
-
-Cada domínio isolado.
-
-#### Padrões de projeto
-
-Uso de padrões para padronização.
-
-#### Documentação contínua
-
-- Swagger/OpenAPI
-- Diagramas UML
-- Documentação técnica
-
-#### Testes automatizados
-
-- Testes unitários
-- Testes de integração
-- Testes E2E
-
----
-
-# 6. Padrões de Projeto Utilizados
-
-## 6.1 Repository Pattern
-
-### Objetivo
-
-Separar lógica de acesso ao banco da regra de negócio.
+Separar acesso ao banco da lógica de negócio.
 
 ### Aplicação
 
@@ -412,15 +153,9 @@ Separar lógica de acesso ao banco da regra de negócio.
 - Pagamentos
 - Negociações
 
-### Benefícios
-
-- Facilidade de manutenção
-- Melhor testabilidade
-- Desacoplamento
-
 ---
 
-## 6.2 Service Layer Pattern
+## 4.2 Service Layer Pattern
 
 ### Objetivo
 
@@ -428,20 +163,14 @@ Centralizar regras de negócio.
 
 ### Aplicação
 
-- CompraService
-- PagamentoService
 - AuthService
+- PagamentoService
+- CompraService
 - NegociacaoService
-
-### Benefícios
-
-- Organização do código
-- Reutilização
-- Facilidade de manutenção
 
 ---
 
-## 6.3 Factory Pattern
+## 4.3 Factory Pattern
 
 ### Objetivo
 
@@ -449,18 +178,12 @@ Padronizar criação de objetos.
 
 ### Aplicação
 
-- Criação de notificações
 - Estratégias de pagamento
-- Tipos de usuário
-
-### Benefícios
-
-- Flexibilidade
-- Redução de dependência
+- Criação de notificações
 
 ---
 
-## 6.4 Strategy Pattern
+## 4.4 Strategy Pattern
 
 ### Objetivo
 
@@ -468,35 +191,112 @@ Permitir múltiplas estratégias de pagamento.
 
 ### Aplicação
 
-#### Métodos
-
 - Pix
 - Cartão
 - Carteira digital
 
-### Benefícios
-
-- Extensibilidade
-- Baixo acoplamento
-
 ---
 
-## 6.5 Observer Pattern
+## 4.5 Observer Pattern
 
 ### Objetivo
 
-Implementar sistema de notificações.
+Implementar sistema de notificações desacoplado.
 
 ### Aplicação
 
-#### Eventos
+- Notificações de compra
+- Transferência de ingresso
+- Suporte
+- Atualização de propostas
 
-- Compra realizada
-- Nova proposta
-- Transferência confirmada
-- Suporte aberto
+---
 
-### Benefícios
+## 4.6 Singleton Pattern
 
-- Comunicação desacoplada
-- Melhor escalabilidade
+### Objetivo
+
+Garantir instância única.
+
+### Aplicação
+
+- Logger
+- Configurações globais
+- Conexão de banco
+
+---
+
+# 5. Decisões Arquiteturais
+
+| Decisão | Justificativa |
+|---|---|
+| Arquitetura em camadas | Melhor organização e manutenção |
+| Monólito modular | Menor complexidade inicial |
+| PostgreSQL | Integridade e confiabilidade |
+| JWT | Autenticação escalável |
+| Redis | Melhoria de desempenho |
+| RabbitMQ | Processamento assíncrono |
+| Docker | Padronização de ambiente |
+| RBAC | Controle de acesso |
+| Escrow | Segurança das transações |
+
+---
+
+# 6. Tecnologias Recomendadas
+
+| Categoria | Tecnologia |
+|---|---|
+| Frontend | React + Next.js |
+| Backend | Node.js + NestJS |
+| Banco de Dados | PostgreSQL |
+| ORM | Prisma / TypeORM |
+| Cache | Redis |
+| Mensageria | RabbitMQ |
+| Containerização | Docker |
+| Cloud | AWS |
+| Monitoramento | Grafana + Prometheus |
+| Autenticação | JWT |
+| Gateway de Pagamento | Mercado Pago / Stripe |
+
+---
+
+# 7. Estrutura Modular do Sistema
+
+| Módulo | Responsabilidade |
+|---|---|
+| Autenticação | Login e controle de acesso |
+| Usuários | Perfis e validação |
+| Eventos | Cadastro e consulta |
+| Anúncios | Publicação de ingressos |
+| Negociação | Chat e propostas |
+| Pagamentos | Escrow e transações |
+| Suporte | Mediação de conflitos |
+| Auditoria | Logs e rastreamento |
+
+---
+
+# 8. Riscos Arquiteturais
+
+| Risco | Mitigação |
+|---|---|
+| Fraudes | Validação de usuários |
+| Sobrecarga | Cache e escalabilidade |
+| Falha em pagamentos | Retry e rollback |
+| Vazamento de dados | HTTPS e criptografia |
+| Crescimento da plataforma | Modularização |
+
+---
+
+# 9. Conclusão
+
+A arquitetura proposta foi definida para atender os principais requisitos funcionais e não funcionais da plataforma de revenda de ingressos.
+
+O uso de arquitetura em camadas, aliado às táticas arquiteturais e padrões de projeto adotados, permite que o sistema tenha:
+
+- Segurança
+- Escalabilidade
+- Facilidade de manutenção
+- Alta confiabilidade
+- Melhor desempenho
+
+A estrutura modular também possibilita evolução futura para microsserviços conforme o crescimento da plataforma.
