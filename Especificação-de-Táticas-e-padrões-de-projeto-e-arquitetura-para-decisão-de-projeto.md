@@ -4,20 +4,18 @@
 
 # 1. Introdução
 
-Este documento apresenta as decisões arquiteturais, táticas de qualidade e padrões de projeto utilizados no desenvolvimento da plataforma de revenda segura de ingressos.
+Este documento apresenta as decisões arquiteturais, táticas de qualidade e padrões de projeto utilizados no desenvolvimento da plataforma de revenda de ingressos.
 
-O sistema tem como objetivo intermediar transações entre compradores e vendedores de ingressos, garantindo maior segurança, confiabilidade e organização no processo de negociação.
+O sistema foi desenvolvido para conectar compradores e vendedores de forma mais segura e organizada.
 
-A arquitetura foi definida considerando os requisitos funcionais e não funcionais do projeto, priorizando:
+A arquitetura foi definida com foco em:
 
-- Segurança
-- Escalabilidade
-- Disponibilidade
-- Desempenho
-- Confiabilidade
-- Manutenibilidade
-
----
+Segurança
+Escalabilidade
+Disponibilidade
+Desempenho
+Confiabilidade
+Manutenção do sistema
 
 # 2. Arquitetura Escolhida
 
