@@ -17,7 +17,7 @@ Desempenho
 Confiabilidade
 Manutenção do sistema
 
-2. Arquitetura Escolhida
+# 2. Arquitetura Escolhida
 ## 2.1 Arquitetura em Camadas
 
 O sistema vai utilizar arquitetura em camadas (Layered Architecture), deixando o código mais organizado e facilitando a separação das responsabilidades de cada parte do sistema.
