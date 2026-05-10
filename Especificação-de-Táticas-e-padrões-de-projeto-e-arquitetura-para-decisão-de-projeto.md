@@ -1,7 +1,3 @@
-# Especificação de Táticas, Padrões de Projeto e Arquitetura para Decisão de Projeto
-
----
-
 # 1. Introdução
 
 Este documento apresenta as decisões arquiteturais, táticas de qualidade e padrões de projeto utilizados no desenvolvimento da plataforma de revenda de ingressos.
