@@ -1,20 +1,17 @@
 1) Cadastro de Usuário
-<img width="600" height="729" alt="Captura de Tela 2026-05-09 às 23 30 45" src="https://github.com/user-attachments/assets/c415ae2a-5eac-4752-b4f6-a16a5dde6492" />
-
-
+<img width="425" height="571" alt="Captura de Tela 2026-05-09 às 23 38 43" src="https://github.com/user-attachments/assets/274b87d1-44db-420a-9ae7-27df0b43b40d" />
 
 2) Login de Usuário
-<img width="3932" height="4016" alt="mermaid-diagram (1)" src="https://github.com/user-attachments/assets/7108862a-f330-4185-a057-28945935bd18" />
+<img width="426" height="584" alt="Captura de Tela 2026-05-09 às 23 39 21" src="https://github.com/user-attachments/assets/16aaf2b2-e49f-402f-b346-68c5aa93e0c9" />
 
 3) Publicar Ingresso
-<img width="4655" height="5174" alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/c0f1e12f-5cb6-4080-8530-e279bb3fada1" />
+<img width="506" height="478" alt="Captura de Tela 2026-05-09 às 23 39 50" src="https://github.com/user-attachments/assets/25a985d7-1468-4bbb-8141-0eb714745c9d" />
 
 4) Buscar Ingressos
-<img width="4146" height="3334" alt="mermaid-diagram (3)" src="https://github.com/user-attachments/assets/d96a337b-301b-4d46-9323-e0987c17de9c" />
+<img width="516" height="549" alt="Captura de Tela 2026-05-09 às 23 40 14" src="https://github.com/user-attachments/assets/bee67f7a-d7c1-4eb2-aafa-3aab9264bb62" />
 
 5) Compra de Ingresso
-<img width="4927" height="8542" alt="mermaid-diagram (4)" src="https://github.com/user-attachments/assets/af8558ab-a9c6-4f0f-9ecd-303642bc05fe" />
+<img width="407" height="701" alt="Captura de Tela 2026-05-09 às 23 40 47" src="https://github.com/user-attachments/assets/da09d10f-7a4a-4f00-a83e-060a8f3b46da" />
 
 6) Avaliar Experiência
-<img width="4132" height="3712" alt="mermaid-diagram (5)" src="https://github.com/user-attachments/assets/fafd990d-0190-4e05-921b-9b5712d7526b" />
-.
+<img width="535" height="677" alt="Captura de Tela 2026-05-09 às 23 41 09" src="https://github.com/user-attachments/assets/a5faeedf-670d-48fa-bdf7-bfa1b5893a7a" />
