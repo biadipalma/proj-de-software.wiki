@@ -15,3 +15,4 @@
 
 6) Avaliar Experiência
 <img width="4132" height="3712" alt="mermaid-diagram (5)" src="https://github.com/user-attachments/assets/fafd990d-0190-4e05-921b-9b5712d7526b" />
+.
