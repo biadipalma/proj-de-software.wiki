@@ -1,5 +1,7 @@
 1) Cadastro de Usuário
-<img width="4900" height="7006" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/ffa199aa-90db-452e-8f37-849921c40005" />
+<img width="600" height="729" alt="Captura de Tela 2026-05-09 às 23 30 45" src="https://github.com/user-attachments/assets/c415ae2a-5eac-4752-b4f6-a16a5dde6492" />
+
+
 
 2) Login de Usuário
 <img width="3932" height="4016" alt="mermaid-diagram (1)" src="https://github.com/user-attachments/assets/7108862a-f330-4185-a057-28945935bd18" />
