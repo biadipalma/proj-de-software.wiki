@@ -17,43 +17,37 @@ Desempenho
 Confiabilidade
 Manutenção do sistema
 
-# 2. Arquitetura Escolhida
-
 ## 2.1 Arquitetura em Camadas
 
-O sistema utilizará arquitetura em camadas (Layered Architecture), permitindo separação de responsabilidades e melhor organização do código.
+O sistema vai utilizar arquitetura em camadas (Layered Architecture), deixando o código mais organizado e facilitando a separação das responsabilidades de cada parte do sistema.
 
 ## Camadas do sistema
 
 | Camada | Responsabilidade |
 |---|---|
-| Frontend | Interface e interação com usuário |
+| Frontend | Tela e interação com o usuário |
 | Backend/API | Regras de negócio |
-| Domínio | Entidades e regras centrais |
-| Persistência | Comunicação com banco de dados |
-| Infraestrutura | Serviços externos e integrações |
+| Domínio | Regras e entidades principais |
+| Persistência | Comunicação com o banco de dados |
+| Infraestrutura | Integrações e serviços externos |
 
 ---
 
 ## 2.2 Modelo Arquitetural
 
-O projeto seguirá inicialmente um modelo:
+Inicialmente, o projeto será desenvolvido como um monólito modular.
 
-- Monólito modular
+Essa abordagem foi escolhida porque deixa o desenvolvimento mais simples no começo e facilita a manutenção do sistema durante o projeto.
 
-Essa abordagem reduz a complexidade inicial e facilita manutenção durante o desenvolvimento.
+### Possível evolução
 
-### Possível evolução futura
+No futuro, o sistema pode ser separado em microsserviços, dividindo módulos como:
 
-O sistema poderá evoluir futuramente para microsserviços, separando módulos como:
-
-- Pagamentos
-- Notificações
-- Chat
-- Auditoria
+- Pagamentos  
+- Notificações  
+- Chat  
+- Auditoria  
 - Autenticação
-
----
 
 # 3. Táticas Arquiteturais
 
@@ -61,15 +55,15 @@ O sistema poderá evoluir futuramente para microsserviços, separando módulos c
 
 ### Objetivo
 
-Garantir proteção de dados e prevenção contra fraudes.
+Garantir mais segurança para os dados dos usuários e evitar fraudes dentro da plataforma.
 
 | Tática | Aplicação |
 |---|---|
-| JWT | Autenticação segura |
-| HTTPS | Criptografia de comunicação |
+| JWT | Autenticação segura dos usuários |
+| HTTPS | Proteção da comunicação |
 | RBAC | Controle de permissões |
 | bcrypt | Criptografia de senhas |
-| Logs de auditoria | Rastreamento de ações |
+| Logs de auditoria | Registro de ações no sistema |
 | Validação documental | Prevenção de fraudes |
 | Rate limiting | Proteção contra ataques |
 
@@ -79,15 +73,15 @@ Garantir proteção de dados e prevenção contra fraudes.
 
 ### Objetivo
 
-Garantir respostas rápidas para múltiplos usuários.
+Garantir respostas rápidas mesmo com vários usuários utilizando a plataforma ao mesmo tempo.
 
 | Tática | Aplicação |
 |---|---|
 | Redis | Cache de consultas |
 | Paginação | Redução de carga |
-| Índices SQL | Busca otimizada |
+| Índices SQL | Otimização de buscas |
 | RabbitMQ | Processamento assíncrono |
-| Filas | Melhor concorrência |
+| Filas | Melhor controle de concorrência |
 
 ---
 
@@ -95,14 +89,14 @@ Garantir respostas rápidas para múltiplos usuários.
 
 ### Objetivo
 
-Permitir crescimento da plataforma sem perda de desempenho.
+Permitir que a plataforma cresça sem perder desempenho.
 
 | Tática | Aplicação |
 |---|---|
 | Docker | Escalabilidade horizontal |
 | Balanceamento de carga | Distribuição de requisições |
-| Modularização | Separação de domínios |
-| Serviços desacoplados | Menor dependência |
+| Modularização | Separação das funcionalidades |
+| Serviços desacoplados | Redução de dependências |
 
 ---
 
@@ -110,12 +104,12 @@ Permitir crescimento da plataforma sem perda de desempenho.
 
 ### Objetivo
 
-Garantir funcionamento contínuo do sistema.
+Garantir que o sistema continue funcionando de forma estável.
 
 | Tática | Aplicação |
 |---|---|
 | Backup automático | Recuperação de dados |
-| Health checks | Monitoramento |
+| Health checks | Monitoramento do sistema |
 | Cloud computing | Alta disponibilidade |
 | Monitoramento contínuo | Detecção de falhas |
 
@@ -125,16 +119,14 @@ Garantir funcionamento contínuo do sistema.
 
 ### Objetivo
 
-Garantir integridade das transações.
+Garantir mais segurança e integridade nas transações realizadas.
 
 | Tática | Aplicação |
 |---|---|
-| Transações ACID | Consistência de dados |
-| Escrow | Retenção segura de pagamento |
-| Rollback | Recuperação em falhas |
-| Confirmação dupla | Garantia de entrega |
-
----
+| Transações ACID | Consistência dos dados |
+| Escrow | Retenção segura do pagamento |
+| Rollback | Recuperação em caso de falhas |
+| Confirmação dupla | Garantia da entrega |
 
 # 4. Padrões de Projeto Utilizados
 
@@ -142,14 +134,14 @@ Garantir integridade das transações.
 
 ### Objetivo
 
-Separar acesso ao banco da lógica de negócio.
+Separar o acesso ao banco de dados das regras de negócio do sistema.
 
 ### Aplicação
 
-- Usuários
-- Eventos
-- Pagamentos
-- Negociações
+- Usuários  
+- Eventos  
+- Pagamentos  
+- Negociações  
 
 ---
 
@@ -157,14 +149,14 @@ Separar acesso ao banco da lógica de negócio.
 
 ### Objetivo
 
-Centralizar regras de negócio.
+Centralizar as regras de negócio da aplicação.
 
 ### Aplicação
 
-- AuthService
-- PagamentoService
-- CompraService
-- NegociacaoService
+- AuthService  
+- PagamentoService  
+- CompraService  
+- NegociacaoService  
 
 ---
 
@@ -172,12 +164,12 @@ Centralizar regras de negócio.
 
 ### Objetivo
 
-Padronizar criação de objetos.
+Padronizar a criação de objetos dentro do sistema.
 
 ### Aplicação
 
-- Estratégias de pagamento
-- Criação de notificações
+- Estratégias de pagamento  
+- Criação de notificações  
 
 ---
 
@@ -185,13 +177,13 @@ Padronizar criação de objetos.
 
 ### Objetivo
 
-Permitir múltiplas estratégias de pagamento.
+Permitir diferentes formas de pagamento sem alterar a lógica principal do sistema.
 
 ### Aplicação
 
-- Pix
-- Cartão
-- Carteira digital
+- Pix  
+- Cartão  
+- Carteira digital  
 
 ---
 
@@ -199,14 +191,14 @@ Permitir múltiplas estratégias de pagamento.
 
 ### Objetivo
 
-Implementar sistema de notificações desacoplado.
+Criar um sistema de notificações desacoplado.
 
 ### Aplicação
 
-- Notificações de compra
-- Transferência de ingresso
-- Suporte
-- Atualização de propostas
+- Notificações de compra  
+- Transferência de ingresso  
+- Suporte  
+- Atualização de propostas  
 
 ---
 
@@ -214,15 +206,13 @@ Implementar sistema de notificações desacoplado.
 
 ### Objetivo
 
-Garantir instância única.
+Garantir que determinados serviços tenham apenas uma instância no sistema.
 
 ### Aplicação
 
-- Logger
-- Configurações globais
-- Conexão de banco
-
----
+- Logger  
+- Configurações globais  
+- Conexão com banco de dados  
 
 # 5. Decisões Arquiteturais
 
