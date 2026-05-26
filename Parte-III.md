@@ -4,7 +4,7 @@ Espeficiçao dos Modelos UML de Projeto que consiste de
 - [4.0 Modelos de Interação](4.0-Modelos-de-Interação)
 
 ## 4.1  Diagrama de Classes de Projeto
-- [Diagrama de Classes de Projeto](Diagrama-de-Classes-de-Projeto)
+- [4.1 Diagrama de Classes de Projeto](4.1-Diagrama-de-Classes-de-Projeto)
 
 ## 4.2 Diagrama de Componentes com as interfaces explícitas
 - [Diagrama de Componentes com as interfaces explícitas](Diagrama-de-Componentes-com-as-interfaces-explícitas)
