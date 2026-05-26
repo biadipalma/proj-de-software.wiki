@@ -1,5 +1,3 @@
-# Plano de Testes — UC05: Compra de Ingresso
-
 ## Plataforma de Revenda Segura de Ingressos
 
 **Autores:**  
