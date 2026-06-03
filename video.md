@@ -8,3 +8,5 @@ https://www.youtube.com/watch?v=mDMhHEkWHSY
 
 Segue link do vídeo diagrama de pacotes:
 
+https://youtu.be/PGS9WGFXoVs
+
