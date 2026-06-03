@@ -5,3 +5,6 @@ https://youtu.be/6B4HmkDB1Lc
 Segue link do video N2:
 
 https://www.youtube.com/watch?v=mDMhHEkWHSY
+
+Segue link do vídeo diagrama de pacotes:
+
